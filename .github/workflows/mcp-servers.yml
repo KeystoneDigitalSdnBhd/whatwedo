@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        server: [lazada, shopee]
+        server: [lazada, shopee, gateway]
         node: [22, 24]
     defaults:
       run:
@@ -65,7 +65,7 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Stdio smoke test (built server)
+      - name: Smoke test (built server)
         run: npm run smoke
 
   audit:
@@ -75,7 +75,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        server: [lazada, shopee]
+        server: [lazada, shopee, gateway]
     defaults:
       run:
         working-directory: mcp/${{ matrix.server }}

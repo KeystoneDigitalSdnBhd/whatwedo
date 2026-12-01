@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "rootDir": "..",
+    "baseUrl": ".",
+    // The gateway compiles the Lazada and Shopee sources together with its own, so
+    // every file must resolve the SDK and zod from this package's node_modules.
+    // Otherwise two copies of McpServer would be in play.
+    "paths": {
+      "@modelcontextprotocol/sdk/*": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/*"],
+      "zod": ["./node_modules/zod/index.d.ts"]
+    }
+  },
+  "include": ["src", "../lazada/src", "../shopee/src"]
+}
