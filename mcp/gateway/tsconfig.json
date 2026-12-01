@@ -15,7 +15,7 @@
     "noEmit": true,
     "rootDir": "..",
     "baseUrl": ".",
-    // The gateway compiles the Lazada and Shopee sources together with its own, so
+    // The gateway compiles the Lazada, Shopee and SSM sources together with its own, so
     // every file must resolve the SDK and zod from this package's node_modules.
     // Otherwise two copies of McpServer would be in play.
     "paths": {
@@ -23,5 +23,5 @@
       "zod": ["./node_modules/zod/index.d.ts"]
     }
   },
-  "include": ["src", "../lazada/src", "../shopee/src"]
+  "include": ["src", "../lazada/src", "../shopee/src", "../ssm/src"]
 }

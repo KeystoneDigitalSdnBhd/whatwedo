@@ -10,6 +10,7 @@ import { createMarketplaceDeps, startGateway } from '../dist/gateway/src/gateway
 const TOKEN = 'a'.repeat(64);
 const LAZADA_TOOLS = 16;
 const SHOPEE_TOOLS = 21;
+const SSM_TOOLS = 3;
 
 let gw;
 before(async () => {
@@ -94,6 +95,8 @@ test('MCP handshake lists both marketplaces and calls a tool', async () => {
     const names = tools.map((t) => t.name);
     assert.equal(names.filter((n) => n.startsWith('lazada_')).length, LAZADA_TOOLS);
     assert.equal(names.filter((n) => n.startsWith('shopee_')).length, SHOPEE_TOOLS);
+    assert.equal(names.filter((n) => n.startsWith('ssm_')).length, SSM_TOOLS);
+    assert.ok(names.includes('kyb_verify_lazada_seller'));
     assert.equal(new Set(names).size, names.length, 'tool names must be unique');
 
     const status = await client.callTool({ name: 'lazada_token_status', arguments: {} });
@@ -108,4 +111,56 @@ test('MCP handshake lists both marketplaces and calls a tool', async () => {
     assert.match(write.content[0].text, /SHOPEE_ENABLE_WRITES/);
     await client.close();
   }
+});
+
+test('kyb_verify_lazada_seller checks the Lazada company name against SSM', async () => {
+  const { createDeps: lazadaDeps } = await import('../dist/lazada/src/server.js');
+  const { loadConfig: lazadaConfig } = await import('../dist/lazada/src/config.js');
+  const { createDeps: ssmDeps } = await import('../dist/ssm/src/server.js');
+  const { loadConfig: ssmConfig } = await import('../dist/ssm/src/config.js');
+
+  const run = async (lazadaCompany) => {
+    const fake = async (input, init) => {
+      const url = new URL(String(input));
+      if (url.hostname.includes('lazada')) {
+        const data = lazadaCompany === null ? { seller_id: 42 } : { seller_id: 42, name_company: lazadaCompany };
+        return new Response(JSON.stringify({ code: '0', request_id: 'r', data }), { headers: { 'content-type': 'application/json' } });
+      }
+      assert.equal(init.headers['x-Gateway-APIKey'], 'k');
+      return new Response(
+        JSON.stringify({
+          getCompProfile: {
+            rocCompanyInfo: { companyName: 'KEYSTONE DIGITAL SDN. BHD.', companyNo: '202601031998', companyStatus: 'E' },
+            rocCompanyOfficerListInfo: { rocCompanyOfficerInfos: { rocCompanyOfficerInfos: [{ name: 'LIM CHI LOON', idNo: '800101145555' }] } },
+          },
+        }),
+        { headers: { 'content-type': 'application/json' } },
+      );
+    };
+    const deps = {
+      lazada: lazadaDeps(lazadaConfig({ LAZADA_APP_KEY: '000000', LAZADA_APP_SECRET: 'x', LAZADA_ACCESS_TOKEN: 't' }), { fetch: fake }),
+      shopee: createMarketplaceDeps({}).shopee,
+      ssm: ssmDeps(ssmConfig({ SSM_API_KEY: 'k', SSM_API_SECRET: 's' }), { fetch: fake }),
+    };
+    const config = loadGatewayConfig({ MCP_GATEWAY_TOKENS: TOKEN, MCP_GATEWAY_PORT: '0' });
+    const g = await startGateway(config, deps);
+    try {
+      const client = new Client({ name: 'kyb-test', version: '0.0.0' });
+      await client.connect(new StreamableHTTPClientTransport(new URL(g.url), { requestInit: { headers: { Authorization: `Bearer ${TOKEN}` } } }));
+      const res = await client.callTool({
+        name: 'kyb_verify_lazada_seller',
+        arguments: { reg_no: '202601031998', claimed_name: 'Keystone Digital Sdn Bhd', representative_name: 'Lim Chi Loon' },
+      });
+      await client.close();
+      assert.notEqual(res.isError, true, res.content[0].text);
+      assert.ok(!res.content[0].text.includes('800101145555'));
+      return JSON.parse(res.content[0].text);
+    } finally {
+      await g.close();
+    }
+  };
+
+  assert.equal((await run('Keystone Digital Sendirian Berhad')).decision, 'VERIFIED');
+  assert.equal((await run('Some Other Trading Sdn Bhd')).decision, 'REJECTED');
+  assert.equal((await run(null)).decision, 'REVIEW', 'no Lazada company name means the marketplace side is unchecked');
 });

@@ -19,7 +19,7 @@ on:
       server:
         description: 'Live check target'
         type: choice
-        options: [all, lazada, shopee]
+        options: [all, lazada, shopee, ssm]
         default: all
 
 permissions:
@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        server: [lazada, shopee, gateway]
+        server: [lazada, shopee, ssm, gateway]
         node: [22, 24]
     defaults:
       run:
@@ -75,7 +75,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        server: [lazada, shopee, gateway]
+        server: [lazada, shopee, ssm, gateway]
     defaults:
       run:
         working-directory: mcp/${{ matrix.server }}
@@ -99,7 +99,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        server: [lazada, shopee]
+        server: [lazada, shopee, ssm]
     environment: ${{ matrix.server }}-live
     defaults:
       run:
@@ -141,6 +141,11 @@ jobs:
           SHOPEE_SHOP_ID: ${{ secrets.SHOPEE_SHOP_ID }}
           SHOPEE_ACCESS_TOKEN: ${{ secrets.SHOPEE_ACCESS_TOKEN }}
           SHOPEE_ENV: ${{ vars.SHOPEE_ENV || 'live' }}
+          # SSM runs against the free sandbox unless the environment overrides it;
+          # production is billed and also needs SSM_LIVE_ALLOW_BILLED=true.
+          SSM_API_KEY: ${{ secrets.SSM_API_KEY }}
+          SSM_API_SECRET: ${{ secrets.SSM_API_SECRET }}
+          SSM_ENV: ${{ vars.SSM_ENV || 'dev' }}
         run: |
           set +e
           npm run --silent live-check

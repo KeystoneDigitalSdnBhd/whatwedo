@@ -1,4 +1,4 @@
-# Build from the mcp/ directory, because the gateway compiles the Lazada and Shopee sources:
+# Build from the mcp/ directory, because the gateway compiles the Lazada, Shopee and SSM sources:
 #   docker build -f gateway/Dockerfile -t whatwedo-mcp-gateway .
 FROM node:22-slim AS build
 WORKDIR /app/gateway
@@ -6,6 +6,7 @@ COPY gateway/package.json gateway/package-lock.json ./
 RUN npm ci --no-fund --no-audit
 COPY lazada/src /app/lazada/src
 COPY shopee/src /app/shopee/src
+COPY ssm/src /app/ssm/src
 COPY gateway/tsconfig.json gateway/tsconfig.build.json ./
 COPY gateway/src ./src
 RUN npm run build && npm prune --omit=dev

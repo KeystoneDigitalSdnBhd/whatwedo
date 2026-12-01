@@ -9,7 +9,8 @@ async function main(): Promise<void> {
 
   const lazada = deps.lazada.config.appKey ? `region=${deps.lazada.config.region} writes=${deps.lazada.config.enableWrites ? 'on' : 'off'}` : 'unconfigured';
   const shopee = deps.shopee.config.partnerId !== undefined ? `env=${deps.shopee.config.env} writes=${deps.shopee.config.enableWrites ? 'on' : 'off'}` : 'unconfigured';
-  process.stderr.write(`whatwedo MCP gateway listening on ${gateway.url} (path ${MCP_PATH}); lazada ${lazada}; shopee ${shopee}\n`);
+  const ssm = deps.ssm.verifier ? `env=${deps.ssm.config.env}${deps.ssm.config.env === 'production' ? ' (billed)' : ''}` : 'unconfigured';
+  process.stderr.write(`whatwedo MCP gateway listening on ${gateway.url} (path ${MCP_PATH}); lazada ${lazada}; shopee ${shopee}; ssm ${ssm}\n`);
 
   const shutdown = () => {
     void gateway.close().finally(() => process.exit(0));

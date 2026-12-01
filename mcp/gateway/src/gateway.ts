@@ -9,20 +9,27 @@ import { registerTools as registerLazadaTools, type ToolDeps as LazadaDeps } fro
 import { loadConfig as loadShopeeConfig } from '../../shopee/src/config.js';
 import { INSTRUCTIONS as SHOPEE_INSTRUCTIONS, createDeps as createShopeeDeps } from '../../shopee/src/server.js';
 import { registerTools as registerShopeeTools, type ToolDeps as ShopeeDeps } from '../../shopee/src/tools.js';
+import { loadConfig as loadSsmConfig } from '../../ssm/src/config.js';
+import { INSTRUCTIONS as SSM_INSTRUCTIONS, createDeps as createSsmDeps } from '../../ssm/src/server.js';
+import { registerTools as registerSsmTools, type ToolDeps as SsmDeps } from '../../ssm/src/tools.js';
 import type { GatewayConfig } from './config.js';
+import { registerKybTools } from './kyb.js';
 
 export const MCP_PATH = '/mcp';
 export const GATEWAY_VERSION = '0.1.0';
 
-const INSTRUCTIONS = `Keystone Digital marketplace tools: Lazada (lazada_*) and Shopee (shopee_*) for the configured seller accounts.
+const INSTRUCTIONS = `Keystone Digital marketplace tools: Lazada (lazada_*), Shopee (shopee_*), SSM register checks (ssm_*) and seller onboarding verification (kyb_verify_lazada_seller).
 
 ${LAZADA_INSTRUCTIONS}
 
-${SHOPEE_INSTRUCTIONS}`;
+${SHOPEE_INSTRUCTIONS}
+
+${SSM_INSTRUCTIONS}`;
 
 export interface MarketplaceDeps {
   lazada: LazadaDeps;
   shopee: ShopeeDeps;
+  ssm: SsmDeps;
 }
 
 /** Marketplace clients and token managers, built once from the environment and shared by every request. */
@@ -30,6 +37,7 @@ export function createMarketplaceDeps(env: Record<string, string | undefined> = 
   return {
     lazada: createLazadaDeps(loadLazadaConfig(env)),
     shopee: createShopeeDeps(loadShopeeConfig(env)),
+    ssm: createSsmDeps(loadSsmConfig(env)),
   };
 }
 
@@ -37,6 +45,8 @@ function createMcpServer(deps: MarketplaceDeps): McpServer {
   const server = new McpServer({ name: 'keystone-whatwedo', version: GATEWAY_VERSION }, { instructions: INSTRUCTIONS });
   registerLazadaTools(server, deps.lazada);
   registerShopeeTools(server, deps.shopee);
+  registerSsmTools(server, deps.ssm);
+  registerKybTools(server, deps);
   return server;
 }
 

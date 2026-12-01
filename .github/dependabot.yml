@@ -17,6 +17,14 @@ updates:
         patterns: ['*']
     open-pull-requests-limit: 5
   - package-ecosystem: npm
+    directory: /mcp/ssm
+    schedule:
+      interval: weekly
+    groups:
+      mcp-ssm:
+        patterns: ['*']
+    open-pull-requests-limit: 5
+  - package-ecosystem: npm
     directory: /mcp/gateway
     schedule:
       interval: weekly

@@ -1,7 +1,8 @@
 # whatwedo MCP gateway
 
-Serves the [Lazada](../lazada/README.md) and [Shopee](../shopee/README.md) MCP tools
-over Streamable HTTP at one URL, for `https://api.keystonedigital.com.my/mcp`.
+Serves the [Lazada](../lazada/README.md), [Shopee](../shopee/README.md) and
+[SSM register](../ssm/README.md) MCP tools over Streamable HTTP at one URL, for
+`https://api.keystonedigital.com.my/mcp`.
 
 The tools reach live seller accounts (orders, payouts, buyer data, and price or stock
 writes when enabled), so the gateway **will not start without bearer tokens**.
@@ -14,7 +15,10 @@ writes when enabled), so the gateway **will not start without bearer tokens**.
 | `/mcp` | GET, DELETE | | 405: there are no sessions or server-initiated streams |
 | `/healthz` | GET | none | `{"status":"ok"}` and nothing else |
 
-- 37 tools: 16 `lazada_*` and 21 `shopee_*`, the same as the stdio servers.
+- 41 tools: 16 `lazada_*`, 21 `shopee_*`, 3 `ssm_*` (the same as the stdio servers), plus
+  `kyb_verify_lazada_seller`, which reads the connected Lazada seller's company name and
+  verifies it, with the applicant's registration number and name, against the SSM register.
+  It returns VERIFIED, REVIEW or REJECTED; see [the SSM README](../ssm/README.md) for the rules.
 - One Lazada client and one Shopee client are built at start-up and shared by all
   requests, so tokens refresh in one place. Use `LAZADA_TOKEN_FILE` and
   `SHOPEE_TOKEN_FILE` on persistent storage. Shopee rotates refresh tokens, so a
