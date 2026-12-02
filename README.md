@@ -5,8 +5,9 @@ whatwedo
 
 - [`mcp/lazada`](mcp/lazada/README.md): Lazada Open Platform (orders, products, finance, logistics) for AI agents.
 - [`mcp/shopee`](mcp/shopee/README.md): Shopee Open Platform v2 (orders, products, payments, logistics, returns) for AI agents.
+- [`mcp/congress`](mcp/congress/README.md): Congress.gov API (US bills, laws, members, CRS summaries), read-only, with citation checks for the VERIFIED tier.
 
-CI for both: `.github/workflows/mcp-servers.yml`.
+CI for all three: `.github/workflows/mcp-servers.yml`.
 
 
 ## Apple Foundation Models
