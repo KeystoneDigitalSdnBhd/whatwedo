@@ -1,0 +1,391 @@
+KEYSTONE ENTITIES - PUBLIC REGISTRY, SOCIAL, TRUST & POLICY KIT
+Version: 1.0 | Effective: 28 December 2026 | Classification: Public
+Status: Publication draft; verify registry details and obtain jurisdiction-specific legal review before publication.
+
+ENTITY RELATIONSHIP
+Keystone Digital Sdn. Bhd., Keystone Intelligence Global and Keystone Insights Corp. are independent parallel sister entities. No parent-subsidiary relationship is asserted. Each is responsible for its own contracts, data processing and legal obligations. Shared branding and links do not transfer responsibility.
+
+1. ENTITY DIRECTORY
+
+KEYSTONE DIGITAL SDN. BHD. (MALAYSIA)
+Website: https://www.keystonedigital.com.my
+Procurement/admin: admin@keystonedigital.com.my
+Abuse: contact@keystonedigital.com.my
+Founding coordinates (not a registered-address assertion): 3.1417 N, 101.7007 E; 50118 Kuala Lumpur, Malaysia
+GLEIF LEI: 9845002F2J91D9A94779
+GLEIF record: https://search.gleif.org/#/record/9845002F2J91D9A94779
+Registration authority code: RA000439 (SSM; NOT a company registration number)
+SSM: https://www.ssm.com.my
+SSM4U: https://www.ssm4u.com.my
+SSM e-Info: https://www.ssm-einfo.my/
+MyGDX provider: https://www.mygdx.gov.my/ms/landing-page/catalog-provider/7aa33cfa-dad0-41d0-95ec-5f6f28de4909?theme=second-theme
+NSPA NCAGE: Y0958; https://eportal.nspa.nato.int/Codification/CageTool/home
+IANA Private Enterprise Number: 67360; https://www.iana.org/assignments/enterprise-numbers/
+Microsoft Marketplace: https://marketplace.microsoft.com/en-us/partners/467acc8f-1561-4618-b4c1-42687f023793/overview
+LINE: @572liexx / @keystonedigital; https://line.me/R/home/public/profile?id=572liexx#~
+Official company registration number: TO BE ADDED
+Registered address: TO BE VERIFIED
+DPO: designation/contact TO BE CONFIRMED; publish only after appointment and applicability assessment.
+
+KEYSTONE INTELLIGENCE GLOBAL (MALAYSIA SOLE PROPRIETORSHIP)
+Website: https://www.keystoneinsights.org
+Procurement/admin: admin@keystoneinsights.org
+Founding coordinates: 3.1417 N, 101.7007 E; 50118 Kuala Lumpur, Malaysia
+GLEIF LEI: 9845002B58DDDM991E21
+GLEIF record: https://search.gleif.org/#/record/9845002B58DDDM991E21
+Nasdaq LEI view: https://nasdaqlei.com/en/search/9845002B58DDDM991E21?q=Keystone%20intelligence%20glob
+Registration authority code: RA000439 (SSM; NOT a business registration number)
+SSM: https://www.ssm.com.my
+SSM4U: https://www.ssm4u.com.my
+SSM e-Info: https://www.ssm-einfo.my/
+NSPA NCAGE: Y0959; https://eportal.nspa.nato.int/Codification/CageTool/home
+IANA Private Enterprise Number: 67460; https://www.iana.org/assignments/enterprise-numbers/
+Official business registration number: TO BE ADDED
+Registered business address: TO BE VERIFIED
+
+KEYSTONE INSIGHTS CORP. (DELAWARE, UNITED STATES)
+Website: https://www.keystoneinsights.us
+Procurement/admin: admin@keystoneinsights.us
+Abuse: contact@keystoneinsights.us
+Registered office (as supplied): 16192 Coastal Highway, Lewes, DE 19958, United States
+GLEIF LEI: 254900MUEU3Z26I2OM74
+GLEIF record: https://search.gleif.org/#/record/254900MUEU3Z26I2OM74
+Registration authority code: RA000602 (Delaware; NOT an entity number)
+Delaware Division of Corporations: https://corp.delaware.gov/
+Delaware entity search; supplied number 10778512: https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx
+IANA Private Enterprise Number: 67359; https://www.iana.org/assignments/enterprise-numbers/
+LINE: @930nhsmb; https://line.me/R/ti/p/@930nhsmb
+Delaware entity number and current status: VERIFY AGAINST OFFICIAL RECORD
+
+ADDITIONAL WEB PROPERTY
+https://keystoneinsights.xyz
+Responsible legal entity and official contact: TO BE CONFIRMED. Do not present as a fourth legal entity or automatically assign it to any one entity.
+
+2. SOCIAL AND ECOSYSTEM LINKS
+WeChat: https://u.wechat.com/kNtFlSoB7s5jiK6eNKgWU5g?s=2
+LINE Keystone Digital: https://line.me/R/home/public/profile?id=572liexx#~
+LINE Keystone Insights Corp.: https://line.me/R/ti/p/@930nhsmb
+RedNote/Xiaohongshu: OFFICIAL URL PENDING
+LinkedIn company: https://www.linkedin.com/company/keystone-insights-corp/
+LinkedIn personal: https://www.linkedin.com/in/owenlimchiloon
+YouTube: https://www.youtube.com/@Mrhagaochips
+Facebook: https://www.facebook.com/share/1Fj9qo9DvZ/
+Credly personal: https://www.credly.com/users/owenlimchiloon
+SAP personal: https://profile.sap.com/u/owenlim0316
+Personal profiles are not corporate registrations or proof of authority to act for an entity.
+
+3. MALAYSIAN REGISTRATION AUTHORITY REFERENCE DIRECTORY
+GLEIF Registration Authorities List reference: 2026-09-30_ra-list-v1.9.xlsx
+Labuan FSA RA000941: https://www.lfsacoral.gov.my/ ; public search https://www.lfsacoral.gov.my/reefs/
+SSM RA000439: https://www.ssm-einfo.my/
+Securities Commission Malaysia RA000942 (funds): https://www.sc.com.my/
+JPPM RA001109: https://mysociety.my/societies ; https://www.ros.gov.my/www/portal-main/semakan2
+Ministry of Education SMIPS RA001142: https://smips.moe.gov.my/utama.cfm?cari=1
+SKM RA001143: https://www.skm.gov.my/ms/
+These are reference authorities, not claims that Keystone entities are registered with every authority listed.
+
+4. PUBLIC WEBSITE LINK STRUCTURE (PROPOSED; NOT CONFIRMED LIVE)
+Publish separately under each relevant domain:
+/legal-entity - legal identity, jurisdiction and registration number
+/verify - official LEI, registry, NCAGE and PEN references
+/contact - entity-specific contact channels
+/privacy - privacy notice
+/terms - terms of use
+/age-disclosure - age self-declaration
+/cookies - cookie and tracking disclosure
+/privacy-rights - data subject requests
+/data-protection - DPO information where applicable
+/data-breach - personal data incident reporting
+/security-policy - vulnerability disclosure
+/acceptable-use - permitted access and prohibited abuse
+/ai-policy - automated retrieval, scraping and AI training policy
+/disclaimer - non-endorsement and independent entity status
+/accessibility - accessibility statement
+/robots.txt - crawler rules
+/sitemap.xml - XML sitemap
+/.well-known/security.txt - vulnerability disclosure metadata
+
+Optional only if actually implemented: Schema.org JSON-LD legal entity data; MTA-STS; Android assetlinks.json; Apple app-site-association; OpenID Connect discovery; DID document; llms.txt. Do not create false service or identity assertions.
+
+5. CRAWLER AND AI USE POLICY
+Human reading, linking, search indexing and expressly authorised live AI retrieval are permitted. Bulk harvesting, unauthorised dataset construction and model training are not authorised. Robots.txt expresses crawler preferences; it does not authenticate visitors, enforce copyright, or secure private endpoints. Protect admin/private areas using authentication, access controls and server rules. Use rate limits/WAF controls where appropriate.
+
+ROBOTS.TXT TEMPLATE (REPLACE <DOMAIN> WITH EACH HOST)
+# Keystone - public search and authorised retrieval; no general training
+# Apply equivalent protection to every explicit allow group.
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Applebot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Baiduspider-render
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Baiduspider-image
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Baiduspider-news
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: PetalBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Sogou web spider
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: 360Spider
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: YisouSpider
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: rednote-websearch-bot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: QwenBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: TongyiBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: AliyunBot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: Doubaobot
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: TikTokSpider
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: omgilibot
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /private/
+
+Sitemap: https://<DOMAIN>/sitemap.xml
+
+Crawler names and provider behaviour are subject to change; do not treat unverified agent strings as official provider commitments. The robots file must be served on each actual host, including www and non-www where separately served.
+
+6. SECURITY.TXT (RFC 9116) TEMPLATE
+Deploy at https://<DOMAIN>/.well-known/security.txt
+Contact: mailto:admin@<DOMAIN>
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, ja, fr
+Canonical: https://<DOMAIN>/.well-known/security.txt
+Policy: https://<DOMAIN>/security-policy
+
+Review expiry before it lapses. Optional Encryption field only after a working public key is published. For keystoneinsights.xyz, do not use an unconfirmed mailbox.
+
+7. SECURITY, ACCEPTABLE ACCESS AND ABUSE POLICY
+Security vulnerabilities: admin@keystonedigital.com.my; admin@keystoneinsights.org; admin@keystoneinsights.us, according to affected entity.
+Abuse reports: contact@keystonedigital.com.my (Keystone Digital) and contact@keystoneinsights.us (Keystone Insights Corp.). No abuse address has been specified for Keystone Intelligence Global or keystoneinsights.xyz.
+Good-faith vulnerability reports are welcome. Do not access other people's information, extract data, change records, disrupt systems, perform denial-of-service attacks, phish users or use social engineering. No testing authorisation is implied merely by publication of security.txt. Any safe-harbour undertaking must be reviewed by counsel before publication.
+Report the affected URL or system, discovery time, steps to reproduce safely, potential impact and secure contact method. Do not include credentials or personal data unnecessarily.
+Public registry links and platform references are for identification, not endorsement or certification.
+
+8. PRIVACY NOTICE AND PDPA TERMS - PUBLIC DRAFT
+Effective: 28 December 2026
+Each entity is a separate controller for data it receives directly, subject to applicable law. This notice covers websites, correspondence and official messaging channels including LINE and WeChat. Keystone Insights Corp. is subject to applicable US law; this notice does not imply Malaysian law alone governs US processing.
+Categories: name, organisation, business contact details, messaging handles, voluntarily submitted verification documents, age self-declaration, IP address, browser and basic security logs.
+Purposes: responding to enquiries, procurement and contracts; KYB and statutory verification; fraud prevention and security; compliance with legal obligations.
+Disclosures: authorised service providers under appropriate arrangements; authorities where legally required; another independent Keystone entity only where appropriate and disclosed or requested. No sale or rental of personal data and no licensing for AI/ML training.
+Cross-border transfers: assess and document applicable grounds and safeguards, including Malaysia PDPA Section 129 and current guidance where relevant. Disclose recipient categories and processing locations accurately.
+Retention: only as long as justified by purpose, security and legal obligations; publish actual category-specific retention periods after confirming operations. Transport encryption and access controls should be implemented, not merely claimed.
+Requests: access, correction, withdrawal of consent and other rights where applicable, subject to legal exceptions. Contact the relevant admin@ address above. Do not promise unconditional deletion where records must be retained by law.
+Governing law: Malaysian entities under applicable Malaysian law; Keystone Insights Corp. under applicable US federal and state law, including Delaware where relevant. Mandatory rights under other applicable laws are not displaced by this statement.
+Privacy notice acknowledgement is not blanket consent to every processing activity. Provide separate consent controls where legally required.
+
+9. AGE SELF-DECLARATION AND REGIONAL DISPLAY RULE
+The age checkbox is visible worldwide, initially unticked. It is mandatory for visitor IPs geolocated to Europe, North America, South America or Australia. It is optional for IPs in other regions. Where geolocation is unavailable, use a conservative fallback and do not claim to have verified location. IP location is approximate, not proof of residence, identity or age. Apply any stricter mandatory local law independently of this display rule.
+Checkbox text:
+[ ] I declare that I am at least 18 years old, or have obtained any necessary parental or guardian consent, and that the information I provide is truthful.
+Log only the minimum needed: declaration value, policy version and submission time, with suitable retention and security. A self-declaration is not age verification. Counsel should review the treatment of minors and whether guardian consent is sufficient for each service and jurisdiction.
+
+10. DATA PROTECTION OFFICER - KEYSTONE DIGITAL SDN. BHD.
+Proposed public page: https://www.keystonedigital.com.my/data-protection
+Designated DPO name/contact: PENDING CONFIRMATION.
+Publish the DPO's identity/contact only when properly designated and confirm applicable statutory registration/notification duties. Keep DPO matters separate from ordinary abuse reports and security vulnerability reports.
+Privacy enquiry interim contact: admin@keystonedigital.com.my (not labelled as the DPO).
+The DPO oversees relevant personal-data compliance, requests, incident escalation, documentation and coordination with authorities, according to applicable legal duties.
+
+11. PERSONAL DATA BREACH PROCESS
+Proposed public page: /data-breach (each relevant domain)
+Report a suspected personal data breach to the relevant entity's administrative contact. For Keystone Digital, use admin@keystonedigital.com.my pending a confirmed DPO channel. Abuse complaints can use contact@keystonedigital.com.my or contact@keystoneinsights.us as appropriate.
+Internal procedure:
+1. Receive and log: reporter, time, affected service, description and available evidence.
+2. Triage and contain: assess severity; revoke exposed access; isolate affected components without destroying evidence.
+3. Investigate: determine affected data, people, locations, cause and likely harm; preserve an access-controlled incident record.
+4. Escalate: notify the authorised incident lead and designated DPO where applicable.
+5. Assess notification duties: determine applicable Malaysian PDPA breach notification rules and any US or other jurisdiction requirements; calculate deadlines from the legally relevant trigger, not from a fixed assumption.
+6. Notify: regulators, affected individuals, processors and contractual counterparties where required; record content, recipients, decisions and timing.
+7. Remediate and recover: correct the fault, restore services, monitor recurrence and review credentials and access.
+8. Close and learn: record root cause, remediation, legal decisions, retention and follow-up actions.
+Do not publish unsupported promises of zero retention or guaranteed deletion. Maintain an internal breach register and response owner.
+
+12. NON-ENDORSEMENT AND VERIFICATION DISCLAIMER
+Official registry, LEI, NCAGE, IANA, marketplace and social links are provided for independent reference. A listing, code or identifier does not by itself establish accreditation, government approval, security assurance, authority to contract or affiliation. Verify each identifier and current status at its issuing source. Registration, individual authorisation and technical security are separate matters.
+
+13. FOOTER TEMPLATE
+Keystone Entities | Independent sister entities; no parent-subsidiary relationship asserted.
+Entity directory | Legal identity | Registry verification | Contact | Privacy | Terms | Age disclosure | Security | Data breach | Acceptable use | AI policy | Accessibility
+Founding coordinates (Malaysia anchor): 3.1417 N, 101.7007 E (50118 Kuala Lumpur, Malaysia); not necessarily the registered address of each entity.
+Procurement/security: admin@keystonedigital.com.my | admin@keystoneinsights.org | admin@keystoneinsights.us
+Abuse: contact@keystonedigital.com.my | contact@keystoneinsights.us
+Additional website: https://keystoneinsights.xyz (responsible entity pending confirmation)
+Reading and search indexing permitted under published crawler rules; unauthorised bulk scraping and AI training not authorised.
+Age self-declaration visible worldwide; mandatory by site policy for Europe, North America, South America and Australia IP locations, optional elsewhere, subject to applicable law.
+
+14. PUBLICATION CHECKLIST
+[ ] Confirm each legal registration number, address and current LEI status.
+[ ] Confirm ownership/responsible entity for keystoneinsights.xyz.
+[ ] Confirm DPO appointment and public DPO contact for keystonedigital.com.my.
+[ ] Confirm privacy, data transfer, retention and breach obligations with counsel.
+[ ] Confirm RedNote URL and account ownership of shared social links.
+[ ] Publish separate policies and technical files on each relevant host.
+[ ] Check robots.txt group precedence and server-side protection of private paths.
+[ ] Test security.txt, sitemap.xml and every live public link.
+[ ] Implement checkbox logic, minimal audit logging and applicable consent requirements.
+[ ] Review annually and whenever law, service or contact details change.
+
+REFERENCE STANDARDS AND OFFICIAL GUIDANCE
+RFC 9116 security.txt: https://www.rfc-editor.org/rfc/rfc9116.html
+Google robots.txt interpretation: https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec
+Malaysia PDPA resources: https://www.pdp.gov.my/en/akta709/
+Malaysia cross-border transfer guidance: https://www.pdp.gov.my/en/akta/personal-data-protection-guidelines-on-cross-border-transfer-of-personal-data-cbpdt/
+GLEIF Registration Authorities List: https://www.gleif.org/en/lei-data/code-lists/gleif-registration-authorities-list
+
+END OF DOCUMENT
