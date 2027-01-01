@@ -1,5 +1,8 @@
 # Security Policy
 
+This repository-specific policy supplements the
+[Keystone Digital organization security policy](https://github.com/KeystoneDigitalSdnBhd/.github/blob/main/SECURITY.md).
+
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities privately through GitHub Security Advisories:
@@ -13,6 +16,13 @@ Do not disclose security vulnerabilities in public issues or pull requests.
 
 We will acknowledge a report when possible and coordinate a fix and disclosure before
 publishing details.
+
+## Authorized testing
+
+The presence of an MCP integration does not authorize testing against live marketplace,
+cloud, financial, or other third-party systems. Obtain explicit authorization before
+testing beyond ordinary permitted access. Use mocks or isolated test accounts, and stop
+if testing reveals data or access that was not intended for you.
 
 ## Supported code
 

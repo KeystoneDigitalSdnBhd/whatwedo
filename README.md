@@ -1,7 +1,7 @@
 # whatwedo
 
-This repository contains Keystone Digital's MCP integrations, Apple Foundation Models
-client, and supporting configuration.
+This repository contains Keystone Digital's MCP integrations and CI, an Apple
+Foundation Models client, and supporting configuration.
 
 ## MCP servers
 
